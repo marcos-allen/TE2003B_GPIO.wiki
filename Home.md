@@ -15,7 +15,7 @@ El desarrollo cuenta con las siguientes características:
 * Se conectó cada salida digital al display de siete segmentos.
 * Las transiciones entre los dígitos del contador duran un segundo.
 
-Las herramientas empleadas incluyen la Raspberry Pi 4, un display de siete segmentos junto con otros elementos para su conexión, y Python 3 en la Raspberry Pi 4 junto con la librería `RPi.GPIO`.
+Las herramientas empleadas incluyen la Raspberry Pi 4, un display de siete segmentos junto con otros elementos para su conexión, y Python 3 en la Raspberry Pi 4 junto con las librería `RPi.GPIO` y `time`.
 
 Por otro lado, para garantizar la validez de los resultados, se documentará el proceso de conexión, el código usado y se verificará en los resultados que todos los dígitos aparezcan correctamente en el display y en orden. Además, las condiciones del sistema, como el sistema operativo, arquitectura y versiones utilizadas, se especificarán para asegurar la reproducibilidad del experimento
 
