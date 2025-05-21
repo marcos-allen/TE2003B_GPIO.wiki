@@ -1,5 +1,5 @@
 # Diseño de la solución propuesta
----
+
 ###  Objetivo
 La solución fue diseñada con el objetivo de representar un contador hexadecimal (0 a F) utilizando un display de siete segmentos conectado a una Raspberry Pi 4 mediante sus pines GPIO. Para ello, se desarrolló un script en Python que realiza el encendido y apagado secuencial de los segmentos del display de acuerdo con cada uno de los 16 caracteres del sistema hexadecimal.
 
@@ -42,7 +42,6 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 
 ## Condiciones de operación del experimento
----
 
 Las condiciones de operación del experimento son aquellas que se necesitan para operar y ejecutar de manera correcta el programa realizado. Estas son las siguientes:
 - Se debe tener instaladas las herramientas necesarias para la ejecución del código en la Raspberry Pi 4.
