@@ -12,7 +12,7 @@ Después se desarrolla la función main, que contiene la configuración de los p
 def main():
 ```
 ### Configuración de los pines
-La función main comienza con la configuración de los pines GPIO; aquí se establece el modo BCM (Broadcom SOC Channel), el cual nos permite configurar los pines utilizando la numeración interna, que se puede encontrar en la numeración como GPIOx, donde x corresponde al número del pin. Después, se declaran variables que corresponden a los pines GPIO utilizados, el nombre de dichas variables corresponde al segmento del display. Al final de la configuración se establece que dichos pines serán utilizados como salidas.
+La función main comienza con la configuración de los pines GPIO; aquí se establece el modo BCM (Broadcom SOC Channel), el cual nos permite configurar los pines utilizando la numeración interna, que se puede encontrar en la numeración como GPIOx, donde x corresponde a la numeración de los pines GPIO. Después, se declaran variables que corresponden a los pines GPIO utilizados, el nombre de dichas variables corresponde al segmento del display. Al final de la configuración se establece que dichos pines serán utilizados como salidas `GPIO.setup(a, GPIO.OUT)`.
 ``` python
     GPIO.setmode(GPIO.BCM)
     GPIO.setwarnings(False)
@@ -44,7 +44,7 @@ Posteriormente, se encuentran agrupadas y etiquetadas las líneas correspondient
     GPIO.output(g, 0)
     time.sleep(1)
 ```
-Dicha estructura es utilizada para cada dígito del contador, en esta se manda como salida un 0 (apagar) o un 1 (encender) para cada elemento del display y en conjunto formar los números y letras correspondientes al contador como se muestra en la imagen (a excepción del número 7 ya letra c, cuyas versiones se pueden encontrar en la sección de resultados). Y, `time.sleep(1)` permite que las transiciones entre los dígitos del contador duren 1 segundo, al suspender la ejecución del programa durante el tiempo especificado.
+Dicha estructura es utilizada para cada dígito del contador, en esta se manda como salida un 0 (apagar) o un 1 (encender) para cada segmento del display y en conjunto formar los números y letras correspondientes al contador como se muestra en la imagen (a excepción del número 7 ya letra c, cuyas versiones se pueden encontrar en la sección de resultados). Y, `time.sleep(1)` permite que las transiciones entre los dígitos del contador duren 1 segundo, al suspender la ejecución del programa durante el tiempo especificado.
 ![digits](https://github.com/user-attachments/assets/76b3fb1a-acd1-4234-97b3-a69f9e71635f)
 El resto de los dígitos se elabora de la manera antes mencionada, como se muestra a continuación.
 ``` python
