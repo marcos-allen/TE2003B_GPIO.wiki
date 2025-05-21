@@ -1,8 +1,8 @@
 ## Diseño de la solución propuesta
 ---
-### Objetivo <br>
--La solución fue diseñada con el objetivo de representar un contador hexadecimal (0 a F) utilizando un display de siete segmentos conectado a una Raspberry Pi mediante sus pines GPIO. Para ello, se desarrolló un script en Python que realiza el encendido y apagado secuencial de los segmentos del display de acuerdo con cada uno de los 16 caracteres del sistema hexadecimal
----
+Objetivo
+La solución fue diseñada con el objetivo de representar un contador hexadecimal (0 a F) utilizando un display de siete segmentos conectado a una Raspberry Pi mediante sus pines GPIO. Para ello, se desarrolló un script en Python que realiza el encendido y apagado secuencial de los segmentos del display de acuerdo con cada uno de los 16 caracteres del sistema hexadecimal
+
 La metodología que se usó en este proyecto fue la siguiente:
 
 1. **Preparación del entorno de trabajo:**
