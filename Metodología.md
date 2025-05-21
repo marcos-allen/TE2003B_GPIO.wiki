@@ -21,14 +21,14 @@ La metodología que se usó en este proyecto fue la siguiente:
 5.  **Ciclo infinito:**
    - El programa se ejecuta en un bucle ```while True ``` para que el contador se repita de forma indefinida.
 
-4.  **Limpieza de pines:**
+6.  **Limpieza de pines:**
    - Se usó ```GPIO.cleanup()``` para resetear los pines después de cada ejecución de la función principal, garantizando seguridad en la operación del hardware
 
-4. **Lectura de datos en la Raspberry Pi:**
+7. **Lectura de datos en la Raspberry Pi:**
    - Se emplea un script en Python para la realización del código.
    - Se mostrará el contador en el display una vez ejecutado el script
 
-5. **Verificación:**
+8. **Verificación:**
    - Se monitoreará la salida en el diplay de 7 segmentos para confirmar que cada uno de los dígitos, del 0 al F, se muestren correctamente. 
 
 
