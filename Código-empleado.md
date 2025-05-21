@@ -185,7 +185,7 @@ El resto de los dígitos se elabora de la manera antes mencionada, como se muest
     time.sleep(1)
 ```
 ### Limpieza de pines
-Una vez declarado el comportamiento de los 16 dígitos se finaliza la función main con la función `cleanup()` que se encarga de limpiar los pines utilizados en el programa, en este caso los pines GPIO, y los resetea a modo input para prevenir daños.
+Una vez declarado el comportamiento de los 16 dígitos se finaliza la función main con la función `cleanup()` que se encarga de limpiar los pines utilizados en el programa, en este caso los pines GPIO, para prevenir daños.
 ``` python
     GPIO.cleanup()
 ```
