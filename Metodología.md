@@ -6,8 +6,8 @@ La solución fue diseñada con el objetivo de representar un contador hexadecima
 La metodología que se usó en este proyecto fue la siguiente:
 
 1. **Preparación del entorno de trabajo:**
-   - Se verificará que tanto la Raspberry Pi como el Arduino estuvieran correctamente alimentados y funcionales.
-   - Se instalarán las herramientas necesarias en la Raspberry Pi (Para el uso de Python ``` pip install python ```.
+   - Se verificará la Raspberry Pi estuviera correctamente alimentada y funcional.
+   - Se instalan las herramientas necesarias en la Raspberry Pi (Para el uso de Python ``` pip install python ```.
 
 2. **Definición de pines GPIO:**
    - Se seleccionaron y configuraron siete pines de la Raspberry Pi como salidas digitales, cada uno conectado a un segmento del display: a-g
