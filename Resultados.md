@@ -42,3 +42,9 @@ Como se observa en las imágenes anteriores, los 16 dígitos del contador se mue
 
 - Las señales digitales de salida de la Raspberry son las adecuadas y no se detectó pérdida de datos.
 - El tiempo de transición entre los dígitos del contador es el adecuado.
+
+### Definición de errores de medición
+
+Podemos ver que el funcionamiento fue correcto; sin embargo, se consideraron posibles fuentes de error que podrían afectar el funcionamiento, a continuación se muestran los siguientes:
+- **Errores por un display inadecuado:** si se utiliza un display de ánodo común, el comportamiento no corresponderá con el esperado; esto debido a que el diseño presentado considera un display de siete segmentos de cátodo común, por lo que es importante verificar el tipo de display previamente.
+- **Errores en el cableado:** se validó con pruebas individuales antes del funcionamiento completo.
