@@ -1,7 +1,7 @@
 El código empleado para verificar la funcionalidad de cada uno de los dieciséis dígitos preestablecidos en el contador fue desarrollado en el lenguaje de programación Python y se desglosa a continuación.
 
 ## Librerías
-El código presentado comienza con la importación de dos librerías, RPi.GPIO as GPIO que permite la configuración de los pines de propósito general, y time que permite el uso de la función sleep para controlar la duración de las transiciones del contador.
+El código presentado comienza con la importación de dos librerías, `RPi.GPIO as GPIO` que permite la configuración de los pines de propósito general, y `time` que permite el uso de la función sleep para controlar la duración de las transiciones del contador.
 ``` python
 import RPi.GPIO as GPIO
 import time
