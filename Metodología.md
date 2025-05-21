@@ -34,7 +34,7 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 ## Entradas y Salidas
 ### Salidas
-   - Señales de cada segmento del display que representa el contador del 0 al F.
+   - Señales de cada segmento del display que representa el contador del 0 al F
 
 ### Visualización
   - Visualización del contador en orden, sin errores.
