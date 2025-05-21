@@ -1,5 +1,5 @@
 
-Una vez realizadas las secciones como se especifica en la sección [Conexiones de los elementos](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Conexiones-de-los-elementos), se puede ejecutar el programa en la terminal de la Rasperry Pi, para esto se utiliza el siguiente comando en terminal.
+Una vez realizadas las secciones como se especifica en la sección [Conexiones de los elementos](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Conexiones-de-los-elementos), se puede ejecutar el programa en la terminal de la Rasperry Pi 4, para esto se utiliza el siguiente comando en terminal.
 ``` 
 python gpio.py
 ``` 
@@ -33,3 +33,12 @@ A continuación se muestran imágenes de cada dígito del contador en el display
         <td><img src=https://github.com/user-attachments/assets/d37ac518-35bc-4957-b319-cbe2b42d5d83 alt="F"></td>
     </tr>
 </table>
+
+### Funcionamiento correcto del contador
+
+Como se observa en las imágenes anteriores, los 16 dígitos del contador se muestran correctamente en el display de siete segmentos. 
+
+### Análisis del comportamiento
+
+- Las señales digitales de salida de la Raspberry son las adecuadas y no se detectó pérdida de datos.
+- El tiempo de transición entre los dígitos del contador es el adecuado.
